@@ -146,6 +146,7 @@ DeskNarrator/
 
 - **本项目开源协议**：本项目原创源代码采用 [MIT License](LICENSE) 开源。
 - **第三方依赖声明**：本项目及便携分发包使用了 `pygame`（LGPL-2.1）、`edge-tts` / `pystray` / `pynput`（LGPL-3.0）及 `PyInstaller` 等优秀开源组件，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- **开发方式说明**：本项目由作者主导产品策划、交互打磨与真机验收，并借助 AI 编程助手协作完成代码实现、多轮安全审计与自动化回归测试；欢迎提交 Issue 或 PR 共同改进。
 - **创意致敬与免责声明**：
   - 本项目内置的人设风格名称与文案仅作风格化创意致敬，与《The Stanley Parable》官方及其他任何影视作品、创作者或品牌无隶属或授权关系；
   - 本项目**不包含、不分发**任何受版权保护的游戏素材或配音员声音样本；
